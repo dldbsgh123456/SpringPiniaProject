@@ -17,13 +17,13 @@
   SELECT no,poster,title,chef
   FROM recipe2
   <include refid="where-no"/>
-  ORDER BY no ASC
+  ORDER BY no DESC
   OFFSET #{start} ROWS FETCH NEXT 12 ROWS ONLY
  </select>
  <!-- COUNT -->
  <select id="recipeCount" resultType="int">
    SELECT COUNT(*)
-   FROM recipe
+   FROM recipe2
    <include refid="where-no"/>
  </select>
  <!-- 상세보기 -->
